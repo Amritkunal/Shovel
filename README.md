@@ -1,22 +1,116 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# SHOVEL
 
-# Run and deploy your AI Studio app
+### Organize Your Classes. Own Your Semester.
 
-This contains everything you need to run your app locally.
+SHOVEL is a modern timetable application designed for 4th Semester B.Tech Civil Engineering students. It provides a simple and intuitive way to manage daily class schedules, explore weekly timetables, track upcoming lectures, and organize academic information.
 
-View your app in AI Studio: https://ai.studio/apps/4be3690a-7b6b-45ba-b2f3-3846c9cea73b
+With a clean dark interface, interactive schedule cards, and flexible class management, SHOVEL makes keeping track of your college routine easier.
 
-## Run Locally
+---
 
-**Prerequisites:**  [Android Studio](https://developer.android.com/studio)
+## Screenshots
 
+### Home — Daily Timetable
 
-1. Open Android Studio
-2. Select **Open** and choose the directory containing this project
-3. Allow Android Studio to fix any incompatibilities as it imports the project.
-4. Create a file named `.env` in the project directory and set `GEMINI_API_KEY` in that file to your Gemini API key (see `.env.example` for an example)
-5. Remove this line from the app's `build.gradle.kts` file: `signingConfig = signingConfigs.getByName("debugConfig")`
-6. Run the app on an emulator or physical device
-7. If you have already published your app in AI Studio, please [request upload key reset](https://support.google.com/googleplay/android-developer/answer/9842756#zippy=%2Crequest-an-upload-key-reset) in Google Play Console.
+View your daily academic schedule with clearly organized class timings, subject names, faculty details, and classroom information.
+
+![SHOVEL Home Screen](screenshots/home.png.jpg)
+
+### Upcoming Classes — Weekly Overview
+
+Stay prepared with an upcoming-class preview and a compact overview of scheduled lectures.
+
+![SHOVEL Upcoming Classes](screenshots/upcoming-classes.png.jpg)
+
+### Custom Class — Schedule Management
+
+Create custom classes by specifying the day, timings, subject, classroom, subject code, and faculty details. Dedicated support for laboratory and practical sessions makes schedule management more flexible.
+
+![SHOVEL Add Custom Class](screenshots/add-class.png.jpg)
+
+---
+
+## Features
+
+- **Daily Timetable:** Access your daily class schedule in an organized layout.
+- **Weekly Navigation:** Easily switch between weekdays and view scheduled classes.
+- **Smart Search:** Find subjects, teachers, and classrooms quickly.
+- **Upcoming Class Preview:** See your next scheduled lecture at a glance.
+- **Custom Class Management:** Add and manage classes with personalized details.
+- **Faculty Information:** Keep track of teachers assigned to individual subjects.
+- **Classroom Details:** Quickly identify lecture rooms and laboratory locations.
+- **Laboratory & Practical Sessions:** Dedicated visual identification for practical classes.
+- **Weekly Schedule Overview:** Get a compact view of your academic routine.
+- **Modern User Interface:** A minimal dark theme with gradients, translucent surfaces, and lime accents.
+
+---
+
+## Application Details
+
+| Category | Details |
+|---|---|
+| Application Name | SHOVEL |
+| Platform | Android |
+| Academic Program | B.Tech Civil Engineering |
+| Semester | 4th Semester |
+| Application Type | Timetable & Schedule Management |
+
+---
+
+## Getting Started
+
+### Prerequisites
+
+- Android Studio
+- Android SDK
+- Android Emulator or a physical Android device
+
+### Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/YOUR-USERNAME/shovel-timetable.git
+```
+
+Open the cloned project directory in Android Studio.
+
+Allow the project to sync and configure its dependencies.
+
+Build and run the application on an emulator or a connected Android device.
+
+---
+
+## Project Structure
+
+```text
+shovel-timetable/
+│
+├── app/
+├── screenshots/
+│   ├── home.png
+│   ├── upcoming-classes.png
+│   └── add-class.png
+│
+├── .gitignore
+├── README.md
+└── ...
+```
+
+---
+
+## Project Vision
+
+SHOVEL aims to make academic schedule management more accessible, organized, and convenient for students.
+
+The goal is simple: spend less time managing your timetable and more time focusing on your studies.
+
+---
+
+## Developer
+
+Developed with a focus on practical usability, clean design, and a better student experience.
+
+---
+
+**SHOVEL — Your Academic Schedule, Simplified.**
