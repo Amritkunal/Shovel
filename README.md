@@ -10,23 +10,11 @@ With a clean dark interface, interactive schedule cards, and flexible class mana
 
 ## Screenshots
 
-### Home — Daily Timetable
-
-View your daily academic schedule with clearly organized class timings, subject names, faculty details, and classroom information.
-
-![SHOVEL Home Screen](screenshots/home.png.jpg)
-
-### Upcoming Classes — Weekly Overview
-
-Stay prepared with an upcoming-class preview and a compact overview of scheduled lectures.
-
-![SHOVEL Upcoming Classes](screenshots/upcoming-classes.png.jpg)
-
-### Custom Class — Schedule Management
-
-Create custom classes by specifying the day, timings, subject, classroom, subject code, and faculty details. Dedicated support for laboratory and practical sessions makes schedule management more flexible.
-
-![SHOVEL Add Custom Class](screenshots/add-class.png.jpg)
+<p align="center">
+  <img src="screenshots/home.png.jpg" width="30%" alt="SHOVEL Home Screen"/>
+  <img src="screenshots/upcoming-classes.png.jpg" width="30%" alt="SHOVEL Upcoming Classes"/>
+  <img src="screenshots/add-class.png.jpg" width="30%" alt="SHOVEL Add Custom Class"/>
+</p>
 
 ---
 
@@ -67,17 +55,23 @@ Create custom classes by specifying the day, timings, subject, classroom, subjec
 
 ### Installation
 
-Clone the repository:
+**1. Clone the repository**
 
 ```bash
 git clone https://github.com/YOUR-USERNAME/shovel-timetable.git
 ```
 
+**2. Open the project**
+
 Open the cloned project directory in Android Studio.
 
-Allow the project to sync and configure its dependencies.
+**3. Configure the project**
 
-Build and run the application on an emulator or a connected Android device.
+Allow Gradle to sync and configure the required dependencies.
+
+**4. Run the application**
+
+Build and run SHOVEL on an Android emulator or a connected Android device.
 
 ---
 
@@ -113,4 +107,7 @@ Developed with a focus on practical usability, clean design, and a better studen
 
 ---
 
-**SHOVEL — Your Academic Schedule, Simplified.**
+<p align="center">
+  <strong>SHOVEL</strong><br/>
+  Your Academic Schedule, Simplified.
+</p>
