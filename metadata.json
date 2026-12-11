@@ -1,0 +1,6 @@
+{
+  "name": "Shovel",
+  "description": "University timetable app for KIIT Civil Engineering with personalized teacher filtering, swipe-up next class tracker, and long-press schedule editing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
