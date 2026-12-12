@@ -39,8 +39,8 @@ With a clean dark interface, interactive schedule cards, and flexible class mana
 |---|---|
 | Application Name | SHOVEL |
 | Platform | Android |
-| Academic Program | B.Tech Civil Engineering |
-| Semester | 4th Semester |
+| Academic Program | -- |
+| Semester | Any (Need customization) |
 | Application Type | Timetable & Schedule Management |
 
 ---
