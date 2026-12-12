@@ -2,7 +2,7 @@
 
 ### Organize Your Classes. Own Your Semester.
 
-SHOVEL is a modern timetable application designed for 4th Semester B.Tech Civil Engineering students. It provides a simple and intuitive way to manage daily class schedules, explore weekly timetables, track upcoming lectures, and organize academic information.
+SHOVEL is a modern timetable application designed for students. It provides a simple and intuitive way to manage daily class schedules, explore weekly timetables, track upcoming lectures, and organize academic information.
 
 With a clean dark interface, interactive schedule cards, and flexible class management, SHOVEL makes keeping track of your college routine easier.
 
